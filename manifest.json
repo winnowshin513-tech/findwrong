@@ -1,7 +1,7 @@
 {
   "name": "改錯字練習本",
   "short_name": "改錯字",
-  "description": "找錯字．動筆訂正．紅筆批改 — 親子錯字練習工具",
+  "description": "找錯字．動筆訂正．紅筆批改 — 錯字練習工具",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
