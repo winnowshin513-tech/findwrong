@@ -1,0 +1,26 @@
+{
+  "name": "改錯字練習本",
+  "short_name": "改錯字",
+  "description": "找錯字．動筆訂正．紅筆批改 — 親子錯字練習工具",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF6ED",
+  "theme_color": "#FAF6ED",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
