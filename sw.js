@@ -1,4 +1,4 @@
-const CACHE_NAME = "typo-app-cache-v1";
+const CACHE_NAME = "typo-app-cache-v2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const PRECACHE_URLS = [
   "./manifest.json",
   "./icon-192.png",
   "./icon-512.png",
+  "./fonts/BpmfGenSekiGothic-R.ttf",
 ];
 
 self.addEventListener("install", (event) => {

@@ -12,15 +12,20 @@ manifest.json   PWA 設定（讓手機/平板可「加入主畫面」）
 sw.js           離線快取（造訪過一次後，沒網路也能繼續用）
 icon-192.png    App 圖示
 icon-512.png    App 圖示
+fonts/BpmfGenSekiGothic-R.ttf   題目文字使用的字體（源樣注音黑體）
 ```
 
-這六個檔案彼此用相對路徑互相參照，**請維持在同一層資料夾**，不要分開放。
+這些檔案彼此用相對路徑互相參照，**請維持原本的資料夾結構**（`fonts` 要是一個子資料夾，其餘檔案放根目錄），不要打散。
+
+字體檔約 7.8MB，第一次連線會下載一次，之後瀏覽器／離線快取會記住，不用每次重新下載。
 
 ## 放到 GitHub Pages，用網址跨裝置使用
 
 1. 到 GitHub 建立一個新的 Repository（Public 或 Private 皆可，Private 也能開 Pages）。
-2. 把上面六個檔案直接上傳到 repo 的「根目錄」（不要包在子資料夾裡）。
-   - 網頁版操作：開啟 repo → **Add file → Upload files** → 把六個檔案一次拖進去 → Commit。
+2. 把這些檔案上傳到 repo 的「根目錄」，**並保留 `fonts` 這個子資料夾**：
+   - 網頁版操作：開啟 repo → **Add file → Upload files** → 把 `index.html`、`styles.css`、`app.js`、`manifest.json`、`sw.js`、`icon-192.png`、`icon-512.png` 直接拖進去 → Commit。
+   - 接著再上傳 `fonts` 資料夾：再次 **Add file → Upload files**，把整個 `fonts` 資料夾（含 `BpmfGenSekiGothic-R.ttf`）拖進去（GitHub 網頁版支援直接拖資料夾，會自動保留 `fonts/` 路徑）→ Commit。
+   - 若已經有舊版檔案在 repo 裡，這次上傳會直接覆蓋同名檔案即可（更新字體＋程式邏輯）。
 3. 進入 repo 的 **Settings → Pages**。
 4. 在「Build and deployment」→ Source 選 **Deploy from a branch**，Branch 選 **main**，資料夾選 **/(root)**，按 **Save**。
 5. 等 1–2 分鐘，畫面會出現網址，格式通常是：
